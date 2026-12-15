@@ -203,6 +203,38 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "kkyubbi",
+    name: "Kkyubbi",
+    year: "2026",
+    summary: "B2B medical retail: ordering and stock for a medicine distributor",
+    lead: "A B2B medical retail platform for a distributor that supplies medicines to hospitals and clinics: orders, stock and reports in one desktop app that keeps working offline.",
+    role: "Design and development, solo",
+    stack: ["Next.js", "React", "Electron", "SQLite (better-sqlite3)", "Supabase", "Postgres"],
+    links: [],
+    sections: [
+      {
+        heading: "What it does",
+        body: [
+          "Hospital and clinic sites order medicines from one distributor. Kkyubbi keeps those orders, the stock behind them and the reports the distributor needs in one place.",
+          "The name comes from a cube: small blocks that fit together into one thing.",
+        ],
+      },
+      {
+        heading: "Local first, synced centrally",
+        body: [
+          "Each computer keeps its own SQLite database through better-sqlite3, so work does not stop when the internet drops. Data syncs to a central Postgres database on Supabase.",
+          "It ships as a Windows desktop app built with Electron, with the interface in Next.js and React.",
+        ],
+      },
+      {
+        heading: "Status",
+        body: [
+          "In development, for a client that distributes medicines to hospital and clinic sites.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "kofi",
     name: "Kofi NFT Marketplace",
     year: "2025",
