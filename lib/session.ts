@@ -20,11 +20,13 @@ const bySlug = (slug: string) => projects.find((p) => p.slug === slug)!;
 const fico = bySlug("fico");
 const ll = bySlug("ledgerlens");
 const kofi = bySlug("kofi");
+const kky = bySlug("kkyubbi");
 const [dee, axcela, dict] = experience;
 
 export const tasks: Task[] = [
   { id: "fico", label: fico.name, meta: `${fico.year}, shipped`, status: "done" },
   { id: "ledgerlens", label: ll.name, meta: `${ll.year}, in Fico`, status: "active" },
+  { id: "kkyubbi", label: kky.name, meta: `${kky.year}, in progress`, status: "active" },
   { id: "kofi", label: "Kofi marketplace", meta: `${kofi.year}, shipped`, status: "done" },
   { id: "job-dee", label: dee.org.replace(" Software Corporation", ""), meta: dee.period, status: "active" },
   { id: "job-axcela", label: axcela.org, meta: axcela.period, status: "done" },
@@ -34,7 +36,7 @@ export const tasks: Task[] = [
 
 export const prompt = {
   user: "Show me what Joshua has built and where he has worked.",
-  agent: `${person.name} is a full-stack and backend developer working in fintech, based in ${person.location}. Below are his three main projects, his jobs, and what he is doing next.`,
+  agent: `${person.name} is a full-stack and backend developer working in fintech, based in ${person.location}. Below are his four main projects, his jobs, and what he is doing next.`,
 };
 
 export const fico_ = {
@@ -139,6 +141,17 @@ export const ledgerlens_ = {
   stack: ll.stack,
 };
 
+export const kkyubbi_ = {
+  sentence: kky.lead,
+  points: [
+    "Each computer keeps its own SQLite database, so orders do not stop when the internet does.",
+    "Sites sync to one central Postgres database on Supabase.",
+    "Packaged as a Windows desktop app with Electron.",
+  ],
+  stack: kky.stack,
+  status: "in development, for a medicine distributor",
+};
+
 export const kofi_ = {
   sentence: kofi.lead,
   stack: kofi.stack,
@@ -149,7 +162,7 @@ export const kofi_ = {
 };
 
 export const jobs = [
-  { id: "job-dee", status: "active" as TaskStatus, sentence: "Current job: keeps a live point-of-sale system, and the sales it records, working and growing.", job: dee },
+  { id: "job-dee", status: "active" as TaskStatus, sentence: "Current job: keeps a live B2B medical retail system, and the sales it records, working and growing.", job: dee },
   { id: "job-axcela", status: "done" as TaskStatus, sentence: "Double-entry bookkeeping (KFI) and real-estate amortization (Prime Amethyst).", job: axcela },
   { id: "job-dict", status: "done" as TaskStatus, sentence: "First dev job: a small attendance system, as an intern.", job: dict },
 ];
