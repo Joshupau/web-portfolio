@@ -241,7 +241,7 @@ export const experience = [
     role: "Software Developer",
     period: "Jun 2026 to present",
     points: [
-      "Maintain and extend the company’s production point-of-sale system, which records live sales transactions: bug fixes, features and ongoing improvements.",
+      "Maintain and extend the company’s production B2B medical retail system, which records live sales transactions: bug fixes, features and ongoing improvements.",
       "Primary on-site developer, taking tasks from requirements through to delivery.",
     ],
   },

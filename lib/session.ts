@@ -149,7 +149,7 @@ export const kofi_ = {
 };
 
 export const jobs = [
-  { id: "job-dee", status: "active" as TaskStatus, sentence: "Current job: keeps a live point-of-sale system, and the sales it records, working and growing.", job: dee },
+  { id: "job-dee", status: "active" as TaskStatus, sentence: "Current job: keeps a live B2B medical retail system, and the sales it records, working and growing.", job: dee },
   { id: "job-axcela", status: "done" as TaskStatus, sentence: "Double-entry bookkeeping (KFI) and real-estate amortization (Prime Amethyst).", job: axcela },
   { id: "job-dict", status: "done" as TaskStatus, sentence: "First dev job: a small attendance system, as an intern.", job: dict },
 ];
