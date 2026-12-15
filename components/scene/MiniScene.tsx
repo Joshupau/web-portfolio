@@ -33,7 +33,7 @@ const CSS = `.mini3d{position:relative;box-sizing:border-box;width:100%;min-widt
 
 /**
  * A small interactive three.js object in a bordered box.
- * cube: "Kkyubbi", a cube of modules that can be taken apart and re-lit per business type.
+ * cube: a cube of modules that can be taken apart and re-lit per business type.
  * token: "Kofi", a marketplace token that can be minted, listed and bought.
  */
 export default function MiniScene({ kind, className }: { kind: Kind; className?: string }) {

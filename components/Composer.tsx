@@ -16,7 +16,7 @@ const go = (id: string) => {
 const scene = (name: "toggle" | "spawn") => window.dispatchEvent(new CustomEvent(`scene:${name}`));
 const tab = (href: string) => window.open(href, "_blank", "noopener,noreferrer");
 
-const SUGGEST = ["fico", "kkyubbi", "kofi", "read fico", "loan demo", "experience", "go offline", "resume", "contact", "help"];
+const SUGGEST = ["fico", "ledgerlens", "kofi", "read fico", "loan demo", "experience", "go offline", "resume", "contact", "help"];
 
 /** Runs one typed command and says what happened. No AI here: a small, honest command list. */
 function run(raw: string): Reply {
@@ -67,7 +67,7 @@ function run(raw: string): Reply {
   }
   if (has("work", "project")) {
     go("work");
-    return { text: "Three projects: Fico, Kkyubbi and Kofi.", ok: true };
+    return { text: "Three projects: Fico, LedgerLens and Kofi.", ok: true };
   }
   if (has("now", "next", "learning", "ai")) {
     go("now-next");

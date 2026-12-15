@@ -8,7 +8,7 @@ import MiniScene from "@/components/scene/MiniScene";
 import OutboxDemo from "./OutboxDemo";
 import PhoneShowcase from "./PhoneShowcase";
 import { education, person } from "@/lib/content";
-import { fico_, jobs, kofi_, kkyubbi_, ledgerlens_, nowNext, prompt, statusMark, tasks, type TaskStatus } from "@/lib/session";
+import { fico_, jobs, kofi_, ledgerlens_, nowNext, prompt, statusMark, tasks, type TaskStatus } from "@/lib/session";
 import s from "./session.module.css";
 
 type Phase = "static" | "wait" | "run" | "done";
@@ -251,29 +251,6 @@ export default function Session() {
           </Tool>
           <p className={s.more}>
             <button type="button" className={s.moreBtn} onClick={() => openCase("ledgerlens")}>
-              Read the full write-up
-            </button>
-          </p>
-        </section>
-
-        <section id="kkyubbi" className={s.turn} aria-labelledby="h-kky">
-          <h2 id="h-kky" className={s.title}>Kkyubbi <Badge status="active" /></h2>
-          <Say>{kkyubbi_.sentence}</Say>
-
-          <Tool name="Run" args="module demo">
-            <p className={s.note}>{kkyubbi_.demo}</p>
-            <MiniScene kind="cube" />
-          </Tool>
-
-          <Tool name="Read" args={<Path>architecture</Path>}>
-            <ul className={s.lines}>
-              {kkyubbi_.points.map((p) => <li key={p}>{p}</li>)}
-              <li><span className={s.dim}>stack </span>{kkyubbi_.stack.join(", ")}</li>
-              <li><span className={s.dim}>status </span>{kkyubbi_.status}</li>
-            </ul>
-          </Tool>
-          <p className={s.more}>
-            <button type="button" className={s.moreBtn} onClick={() => openCase("kkyubbi")}>
               Read the full write-up
             </button>
           </p>
